@@ -51,9 +51,9 @@ Many of these metadata elements, which you will recognize, are drawn from the Du
 
 10. Hope Diamond, aka ‘French Blue’ or ‘Blue Diamond’. The largest blue diamond in the world, weighing 48.52 carats, it was bought by Louis XIV and cut by jeweler Sieur Pitau and stolen in 1792. In 2005, American scientists confirmed that the Hope Diamond is the original from France. In 2010 it was displayed in the Smithsonian.
 
-![Terracotta Army Soldiers](https://commons.wikimedia.org/wiki/File:Terrakotta_2006_1.jpg#/media/File:Terrakotta_2006_1.jpg)
+![Hope Diamond](https://upload.wikimedia.org/wikipedia/commons/f/f6/HopeDiamondwithLighting2.JPG)
 
-(Soldiers of the Terracotta Army. Wikimedia Commons.)
+(Hope Diamond. Wikimedia Commons.)
 
 11. General Antonio Lopez de Santa Anna’s Prosthetic Leg. The general’s prosthetic leg was captured during the Mexican-American War by Illinois troops (the Fourth Regiment Illinois Volunteers) after the U.S. victory in the Battle of Cerro Gordo in 1847. The prosthetic was briefly sent to the Crystal Palace in London and later shown in Washington, D.C. Despite requests to return the leg to Mexico or Texas, it is now stored under glass at the Illinois National Guard headquarters in Springfield for public viewing. 
 
@@ -62,5 +62,9 @@ Many of these metadata elements, which you will recognize, are drawn from the Du
 13. 300 Million Yen. On December 10, 1968 in Tokyo, Japan,  294,307,500 yen (then equivalent to US$817,520) were stolen from the Kokubunji branch of the Nihon Shintaku Ginko (bank) in what was the largest heist in Japanese history at the time. Though no longer under the statute of limitations, the thief has yet to come forward or be revealed, and where the money went remains unknown. 
 
 14. The Empire State Building. On December 1, 2008, the New York Daily News stole the iconic skyscraper by exploiting (and exposing) a legal loophole, through which some of the newspaper’s journalists were able to get the city to transfer the deeds of the tower to a fraudulent party using a forged notary stamp. The heist, one of the biggest of American history, took less than 90 minutes. The US$1.89 billion tower was returned within less than 24 hours. 
+
+![Empire State Building](https://upload.wikimedia.org/wikipedia/commons/1/10/Empire_State_Building_%28aerial_view%29.jpg)
+
+(Empire State Building. Wikimedia Commons.)
 
 15. Fred Rogers’ Chevy Impala.  Mister Rogers’ used Chevrolet Impala was purportedly stolen in 1990 and returned to the place from which it was taken within 48 hours, after a police report was filed and several local news and media outlets had picked up the story. A note was left on the dashboard of the car, reading, "If we'd known it was yours, we never would have taken it."
