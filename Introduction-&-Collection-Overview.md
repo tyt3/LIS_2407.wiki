@@ -33,7 +33,7 @@ Many of these metadata elements, which you will recognize, are drawn from the Du
 
 ![Ishtar Gate Pergamon Museum](https://upload.wikimedia.org/wikipedia/commons/e/e3/Ishtar_Gate_at_Berlin_Museum.jpg)
 
-(“Ishtar Gate at Berlin Museum.” Wikimedia Commons.)
+(Ishtar Gate at Berlin Museum. Wikimedia Commons.)
 
 3. Jules Rimet Trophy (1966). FIFA World Cup winner award, stolen from display at Westminster Hall, London, 20 March, 1966, recovered from under a hedge in Beulah Hill, London, 27 March 1966 by “Pickles” the dog.
 
@@ -51,7 +51,7 @@ Many of these metadata elements, which you will recognize, are drawn from the Du
 
 10. Hope Diamond, aka ‘French Blue’ or ‘Blue Diamond’. The largest blue diamond in the world, weighing 48.52 carats, it was bought by Louis XIV and cut by jeweler Sieur Pitau and stolen in 1792. In 2005, American scientists confirmed that the Hope Diamond is the original from France. In 2010 it was displayed in the Smithsonian.
 
-![Soldiers of the Terracotta Army](https://commons.wikimedia.org/wiki/File:Terrakotta_2006_1.jpg#/media/File:Terrakotta_2006_1.jpg)
+![Terracotta Army Soldiers](https://commons.wikimedia.org/wiki/File:Terrakotta_2006_1.jpg#/media/File:Terrakotta_2006_1.jpg)
 
 (Soldiers of the Terracotta Army. Wikimedia Commons.)
 
@@ -59,7 +59,7 @@ Many of these metadata elements, which you will recognize, are drawn from the Du
 
 12. Saint-Georges majeur au crépuscule (San Giorgio Maggiore at Dusk). The Impressionist painting by Claude Monet was stolen from the Metropolitan Museum of Art in the 1999 American heist film The Thomas Crown Affair by Thomas Crown (played by Pierce Brosnan). In reality, the painting exists in two versions; one is housed in the National Museum Cardiff in Cardiff, Wales, and the other in the Bridgestone Museum of Art in Tokyo, Japan. 
 
-13.300 Million Yen. On December 10, 1968 in Tokyo, Japan,  294,307,500 yen (then equivalent to US$817,520) were stolen from the Kokubunji branch of the Nihon Shintaku Ginko (bank) in what was the largest heist in Japanese history at the time. Though no longer under the statute of limitations, the thief has yet to come forward or be revealed, and where the money went remains unknown. 
+13. 300 Million Yen. On December 10, 1968 in Tokyo, Japan,  294,307,500 yen (then equivalent to US$817,520) were stolen from the Kokubunji branch of the Nihon Shintaku Ginko (bank) in what was the largest heist in Japanese history at the time. Though no longer under the statute of limitations, the thief has yet to come forward or be revealed, and where the money went remains unknown. 
 
 14. The Empire State Building. On December 1, 2008, the New York Daily News stole the iconic skyscraper by exploiting (and exposing) a legal loophole, through which some of the newspaper’s journalists were able to get the city to transfer the deeds of the tower to a fraudulent party using a forged notary stamp. The heist, one of the biggest of American history, took less than 90 minutes. The US$1.89 billion tower was returned within less than 24 hours. 
 
