@@ -6,11 +6,12 @@
 * Christopher Murry
 
 ### Table of Contents
-1. Introduction & Collection Overview
-2. Overview of Users, Controlled Vocabulary & Encoding Schemas, Local Vocabularies, and other considerations
-3. Functional Requirements
-4. Application Profile Table
-5. Crosswalked Examples
+1. Home
+2. Introduction & Collection Overview
+3. Overview of Users, Controlled Vocabulary & Encoding Schemas, Local Vocabularies, and other considerations
+4. Functional Requirements
+5. Application Profile Table
+6. Crosswalked Examples
 
 ![Mask Icon](https://upload.wikimedia.org/wikipedia/commons/3/3b/Mask_icon.svg)
 (Mask Icon. Wikimedia Commons.)
