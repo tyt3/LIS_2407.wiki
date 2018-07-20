@@ -1,1 +1,9 @@
-Welcome to the LIS_2407 wiki!
+# Welcome to the Team Caper wiki for our "Famously Stolen Objects" metadata collection! 
+
+## Team Caper are:
+* Ty'rica Terry
+* Shuting Wu
+* Christopher Murry
+
+![Mask Icon](https://upload.wikimedia.org/wikipedia/commons/3/3b/Mask_icon.svg)
+(Mask Icon. Wikimedia Commons.)
