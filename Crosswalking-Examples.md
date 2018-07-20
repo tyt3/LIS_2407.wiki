@@ -1,0 +1,1 @@
+## Items of the collection crosswalked to Dublin Core
