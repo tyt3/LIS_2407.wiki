@@ -7,7 +7,7 @@
 
 * Complete Table of Contents under the Home tab & add links if possible.
 
-* Create Application Profile table
+** Create Application Profile table
 * Add XML schema as .xsd file
 
 * Complete sample records and upload
