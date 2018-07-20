@@ -4,6 +4,8 @@
     - draft overview of metadata schema considered when developing this local schema
     - draft functional requirements for faceting, searching, limiting, and browsing
 
+* Add links to the Table of Contents under the Home tab.
+
 * Create Application Profile table
 * Add XML schema as .xsd file
 
