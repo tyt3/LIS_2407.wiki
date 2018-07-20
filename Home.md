@@ -6,7 +6,9 @@
 * Christopher Murry
 
 ### Table of Contents
-1. Introduction & Overview to the Collection
+1. Introduction & Collection Overview
+2. Overview of Users, Controlled Vocabulary & Encoding Schemas, Local Vocabularies, and other considerations
+3. 
 
 ![Mask Icon](https://upload.wikimedia.org/wikipedia/commons/3/3b/Mask_icon.svg)
 (Mask Icon. Wikimedia Commons.)
