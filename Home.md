@@ -6,15 +6,14 @@
 * Shuting Wu
 
 ## Table of Contents
-1. Home
-2. [Introduction & Collection Overview](https://github.com/tyt3/LIS_2407/wiki/2.-Introduction-&-Collection-Overview)
-3. [Users & Usage](https://github.com/tyt3/LIS_2407/wiki/3.-Users-&-Usage)
-4. [Controlled Vocabulary/Encoding Schemas & Metadata Schemas](https://github.com/tyt3/LIS_2407/wiki/4.-Controlled-Vocabulary-Encoding-Schemas-&-Metadata-Schemas)
-5. [Functional Requirements](https://github.com/tyt3/LIS_2407/wiki/5.-Functional-Requirements)
-6. [Application Profile](https://github.com/tyt3/LIS_2407/wiki/6.-Application-Profile)
-7. [XML Schema](https://github.com/tyt3/LIS_2407/wiki/7.-XML-Schema)
-8. [Sample XML Records](https://github.com/tyt3/LIS_2407/wiki/8.-Sample-XML-Records)
-9. [Samples Records for Crosswalking to Dublin Core](https://github.com/tyt3/LIS_2407/wiki/9.-Samples-Records-for-Crosswalking-to-Dublin-Core)
+1. [Introduction & Collection Overview](https://github.com/tyt3/LIS_2407/wiki/1.-Introduction-&-Collection-Overview)
+2. [Users & Usage](https://github.com/tyt3/LIS_2407/wiki/2.-Users-&-Usage)
+3. [Controlled Vocabulary/Encoding Schemas & Metadata Schemas](https://github.com/tyt3/LIS_2407/wiki/3.-Controlled-Vocabulary,-Encoding-Schemas-&-Metadata-Schemas)
+4. [Functional Requirements](https://github.com/tyt3/LIS_2407/wiki/4.-Functional-Requirements)
+5. [Application Profile](https://github.com/tyt3/LIS_2407/wiki/5.-Application-Profile)
+6. [XML Schema](https://github.com/tyt3/LIS_2407/wiki/6.-XML-Schema)
+7. [Sample XML Records](https://github.com/tyt3/LIS_2407/wiki/7.-Sample-XML-Records)
+8. [Samples Records for Crosswalking to Dublin Core](https://github.com/tyt3/LIS_2407/wiki/8.-Samples-Records-for-Crosswalking-to-Dublin-Core)
 
 <br/>
 <br/>
