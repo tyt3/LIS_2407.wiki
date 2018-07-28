@@ -8,7 +8,7 @@
 ## Table of Contents
 1. [Introduction & Collection Overview](https://github.com/tyt3/LIS_2407/wiki/1.-Introduction-&-Collection-Overview)
 2. [Users & Usage](https://github.com/tyt3/LIS_2407/wiki/2.-Users-&-Usage)
-3. [Controlled Vocabulary/Encoding Schemas & Metadata Schemas](https://github.com/tyt3/LIS_2407/wiki/3.-Controlled-Vocabulary,-Encoding-Schemas-&-Metadata-Schemas)
+3. [Controlled Vocabularies, Encoding Schemas, & Metadata Element Descriptions](https://github.com/tyt3/LIS_2407/wiki/3.-Controlled-Vocabularies,-Encoding-Schemes,-&-Metadata-Element-Descriptions)
 4. [Functional Requirements](https://github.com/tyt3/LIS_2407/wiki/4.-Functional-Requirements)
 5. [Application Profile](https://github.com/tyt3/LIS_2407/wiki/5.-Application-Profile)
 6. [XML Schema](https://github.com/tyt3/LIS_2407/wiki/6.-XML-Schema)
