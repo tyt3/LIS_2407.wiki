@@ -1,4 +1,4 @@
-# Famously Stolen Objects Collection / Caper 1.0 Metadata Schema
+<h1 align="center">Famously Stolen Objects Collection / Caper 1.0 Metadata Schema</h1>
 
 <p align="center">Welcome to Team Caper's wiki for our "Famously Stolen Objects" Collection and Caper 1.0 Metadata Schema! Here, you can find out more about the collection and the local schema we created so that users like you can access information about each famously stolen object.</p> 
 
