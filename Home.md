@@ -10,7 +10,7 @@
 * Shuting Wu
 
 ## Table of Contents
-1. [Introduction & Collection Overview](https://github.com/tyt3/LIS_2407/wiki/1.-Introduction-&-Collection-Overview)
+1. [Introduction](https://github.com/tyt3/LIS_2407/wiki/1.-Introduction)
 2. [Users & Usage](https://github.com/tyt3/LIS_2407/wiki/2.-Users-&-Usage)
 3. [Controlled Vocabularies & Encoding Schemes](https://github.com/tyt3/LIS_2407/wiki/3.-Controlled-Vocabularies-&-Encoding-Schemes)
 4. [Related Metadata Schemas](https://github.com/tyt3/LIS_2407/wiki/4.-Related-Metadata-Standards-&-Schemas)
