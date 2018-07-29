@@ -1,4 +1,8 @@
-<h1 align="center">Welcome to the Team Caper wiki for our "Famously Stolen Objects" metadata collection!</h1> 
+# Caper 1.0 Metadata Scheme
+
+<p align="center">Welcome to Team Caper's wiki for the Caper 1.0 Metadata Schema, the local schema for our "Famously Stolen Objects" collection!</p> 
+
+&nbsp;
 
 ## Team Caper
 * Christopher Murry
