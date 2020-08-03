@@ -6,7 +6,7 @@
 
 ## Team Caper
 * Christopher Murry
-* Ty'rica Terry
+* Tyrica Terry Kapral
 * Shuting Wu
 
 ## Table of Contents
